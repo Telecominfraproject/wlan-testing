@@ -1,4 +1,4 @@
-## TIP Open WiFi Test Automation
+## Open WiFi Test Automation
 
 ### Overview
 
